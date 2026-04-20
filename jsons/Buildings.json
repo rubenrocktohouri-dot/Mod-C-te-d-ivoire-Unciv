@@ -1,0 +1,97 @@
+[
+ {
+  "name": "Basilique Notre-Dame de la Paix",
+  "unique": "World Wonder",
+  "cost": 500,
+  "uniques": [
+      "[+4 Culture]", 
+      "[+2 Faith]",
+      "[+20]% [Culture] [in this city]",
+      "Only available <if [Chocolaterie Nationale] is constructed in all [non-Puppeted] cities>",
+      "Only available <after discovering [Theology]>"
+    ]
+  },
+  {
+    "name": "Ponts de lianes de Man",
+    "unique": "National Wonder",
+    "cost": 250,
+    "uniques": [
+        "[+2 Culture]", 
+        "All land units ignore river movement penalties",
+        "Only available <after discovering [Construction]>"
+    ]
+  },
+  {
+    "name": "Les 18 Montagnes",
+    "unique": "National Wonder",
+    "cost": 300,
+    "uniques": [
+        "[+3 Culture]", 
+        "[+2 Production] from [Mountain] tiles [in this city]",
+        "Only available <after discovering [Compass]>"
+    ]
+  },
+  {
+    "name": "Port Autonome d'Abidjan",
+    "unique": "World Wonder",
+    "cost": 400,
+    "uniques": [
+        "Must be coastal", 
+        "[+3 Gold] from [Coast] tiles [in this city]",
+        "[+1 Gold] from [Ocean] tiles [in this city]", 
+        "[+25]% [Gold]",
+        "[+1] Movement <for [Naval] units>",
+        "Only available <after discovering [Navigation]>"
+    ]
+  },
+ {
+  "name": "Chocolaterie Nationale",
+  "replaces": "Monument",
+  "uniqueTo": "CoteDIvoire",
+  "cost": 40,
+  "uniques": [
+      "[+2 Culture]",
+      "[+1 Happiness]",
+      "[+3 Gold] from [Cacao] tiles [in this city]",
+      "[+1 Gold] from [Plantation] tiles [in this city]"
+    ]
+  },
+{
+    "name": "Centre de Recherche Café-Cacao",
+    "replaces": "University",
+    "uniqueTo": "CoteDIvoire",
+    "cost": 160,
+    "uniques": [
+        "[+33]% [Science] [in this city]",
+        "[+2 Science] from [Plantation] tiles [in this city]",
+        "[+2 Science] from [Jungle] tiles [in this city]",
+        "Only available <after discovering [Education]>"
+    ]
+  },
+  {
+  "name": "Barrage de Soubré",
+  "unique": "National Wonder",
+  "uniqueTo": "CoteDIvoire",
+  "cost": 250,
+  "uniques": [
+    "Must be next to [River]",
+    "[+4 Production]",
+    "[+15]% Production when constructing [Military] units [in this city]",
+    "[+1 Gold] from [River] tiles [in this city]",
+    "Only available <after discovering [Electricity]>"
+  ]
+  },
+  {
+    "name": "Port de San-Pédro",
+    "replaces": "Harbor",
+    "uniqueTo": "CoteDIvoire",
+    "cost": 120,
+    "uniques": [
+        "Must be coastal",
+        "Allows water routes to be formed through this city",
+        "[+1 Production] from [Sea Resource] tiles [in this city]",
+        "[+2 Gold] from [Sea Resource] tiles [in this city]",
+        "Only available <after discovering [Compass]>"
+    ]
+  }
+]

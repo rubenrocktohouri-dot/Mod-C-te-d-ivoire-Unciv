@@ -1,0 +1,55 @@
+[
+  {
+    "name":"CoteDIvoire", 
+    "leaderName": "Félix Houphouët-Boigny",
+    "adjective": ["Ivoirien", "Ivoirienne"],
+    "outerColor": [255, 130, 0],
+    "innerColor": [0, 154, 68],
+    "startBias": ["Jungle", "Cocoa"],
+    "preferredVictoryType": "Cultural",
+    "uniqueName": "Le Miracle Ivoirien",
+    "baseNation": "Carthage",
+    "icon": "Carthage",
+    "uniques": [
+    "[+1 Gold, +1 Food] from [Plantation] tiles [in all cities]",
+    "[+20]% [Culture] [in all cities]"
+    ],
+    "units": [
+      {
+        "name": "Zouglouman",
+        "baseUnit": "Great Artist",
+        "replaces": "Great Artist"
+      },
+      {
+        "name": "Archer de la Savane",
+        "baseUnit": "Composite Bowman",
+        "replaces": "Composite Bowman"
+      },
+      {
+        "name": "VAB Ivoirien",
+        "baseUnit": "Mechanized Infantry",
+        "replaces": "Mechanized Infantry"
+      },
+      {
+        "name": "SAM Ivoirien",
+        "baseUnit": "Mobile SAM",
+        "replaces": "Mobile SAM"
+      }
+    ],
+    "buildings": [
+      {
+        "name": "Chocolaterie Nationale",
+        "baseBuilding": "Monument"
+      },
+      {
+        "name": "Centre de Recherche Café-Cacao",
+        "baseBuilding": "University"
+      },
+      {
+        "name": "Port de San-Pédro",
+        "baseBuilding": "Harbor"
+      }
+    ],
+    "cities": ["Yamoussoukro", "Abidjan", "Bouaké", "Gagnoa", "Korhogo", "San-Pédro"]
+  }
+]

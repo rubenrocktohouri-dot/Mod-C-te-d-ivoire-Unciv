@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Archer de la Savane",
+    "unitType": "Archery",
+    "replaces": "Composite Bowman",
+    "uniqueTo": "CoteDIvoire",
+    "icon": "Composite Bowman",
+    "cost": 75,
+    "movement": 2,
+    "strength": 7,
+    "rangedStrength": 11,
+    "range": 2,
+    "uniques": [
+      "[+33]% Strength <when fighting in [Jungle] tiles>",
+      "Earn 33% of the killed unit's strength as Culture"
+    ]
+  },
+  {
+    "name": "VAB Ivoirien",
+    "unitType": "Melee",
+    "replaces": "Mechanized Infantry",
+    "uniqueTo": "CoteDIvoire",
+    "icon": "Mechanized Infantry",
+    "cost": 375,
+    "movement": 5,
+    "strength": 90,
+    "uniques": [
+      "All land units ignore river movement penalties",
+      "Can move after attacking",
+      "[+20]% Strength <in [Friendly Land] tiles>"
+    ]
+  },
+  {
+    "name": "SAM Ivoirien",
+    "unitType": "Archery",
+    "replaces": "Mobile SAM",
+    "uniqueTo": "CoteDIvoire",
+    "icon": "Mobile SAM",
+    "cost": 420,
+    "movement": 3,
+    "strength": 65,
+    "uniques": [
+      "Interception range (2)",
+      "Bonus vs Aircraft (150)",
+      "Can see invisible units",
+      "All terrain costs 1 move",
+      "[+15]% Strength <when adjacent to a [City] unit>"
+    ]
+  }
+]
